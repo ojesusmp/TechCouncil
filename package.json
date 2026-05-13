@@ -1,0 +1,44 @@
+{
+  "name": "@ojesusmp/techcouncil",
+  "version": "1.0.0",
+  "description": "Four-seat technical decision council (Musk, Schneier, DHH, Solomon) for any IT decision. Claude Code skill.",
+  "keywords": [
+    "claude-code",
+    "claude-skill",
+    "decision-support",
+    "architecture",
+    "security",
+    "council"
+  ],
+  "homepage": "https://github.com/ojesusmp/TechCouncil",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ojesusmp/TechCouncil.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ojesusmp/TechCouncil/issues"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "Orlando Molina",
+    "url": "https://github.com/ojesusmp"
+  },
+  "contributors": [
+    {
+      "name": "TruePointAgents",
+      "url": "https://github.com/ojesusmp"
+    }
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE",
+    "install.cjs"
+  ],
+  "scripts": {
+    "postinstall": "node install.cjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

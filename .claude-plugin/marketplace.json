@@ -1,0 +1,28 @@
+{
+  "name": "techcouncil",
+  "owner": {
+    "name": "Orlando Molina",
+    "url": "https://github.com/ojesusmp"
+  },
+  "metadata": {
+    "description": "TruePointAgents marketplace hosting the techcouncil Claude Code skill.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "techcouncil",
+      "source": ".",
+      "description": "Four-seat technical decision council (Musk, Schneier, DHH, Solomon) for any IT decision.",
+      "version": "1.0.0",
+      "category": "decision-support",
+      "tags": ["decision", "architecture", "security", "council", "verdict"],
+      "license": "MIT",
+      "homepage": "https://github.com/ojesusmp/TechCouncil",
+      "repository": "https://github.com/ojesusmp/TechCouncil",
+      "author": {
+        "name": "Orlando Molina",
+        "url": "https://github.com/ojesusmp"
+      }
+    }
+  ]
+}
