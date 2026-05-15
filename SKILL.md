@@ -51,6 +51,7 @@ Smallest Testable Action: <binary or numeric pass/fail, runnable in <72h, under 
 Verifiable Success Criterion: <observable evidence the action worked>
 Verdict: PROCEED | SIMPLIFY | STOP-AND-RECLARIFY
 Why: <one line, load-bearing reason, may cite any of the three lenses>
+For peers: <one line — what Marketing / Sales / Operations / Decision / CX must know about this verdict>
 ```
 
 If Musk's framing and Schneier's findings conflict in a way neither can resolve, Solomon appends:
@@ -151,6 +152,64 @@ Verdict: PROCEED
 Why: DHH cost + Schneier isolation plan + Musk anti-mass all align.
 ```
 
+## Cross-Council Coordination
+
+This council operates alongside five sibling councils (four standard + one specialized):
+
+- **Technical Council (TC4)** — Musk / Schneier / DHH / Solomon
+- **Marketing Council (MC)** — Pitcher / Skeptic / Hormozi / Foreman
+- **Sales Council (SC5)** — Closer / Consultant / Buyer-Skeptic / Cialdini / Foreman
+- **Operations Council (OC4)** — Drucker / Deming / Munger / Solomon
+- **Decision Council (DC4)** — Popper / Taleb / Kahneman / Solomon
+- **Customer Experience Council (CXC4)** — Bezos / Brown / Norman / Solomon *(specialized — fires only on visitor/customer-facing decisions; not part of standard joint-trigger)*
+
+Solo council runs by default. Cross-council coordination fires only when triggered.
+
+### Joint-Trigger Rule
+
+Joint session fires when a decision touches >=2 of:
+
+- price
+- public promise
+- support burden
+- customer commitment
+- regulated risk
+- Version 1 scope
+- delivery timeline
+
+If decision affects post-sale onboarding, support, revisions, or retention → Operations must be consulted.
+
+If decision affects only one area, the council decides alone and emits the Liaison Block (above) so siblings stay informed without ceremony.
+
+### Tri-Council (or Quad-Council) Verdict Block
+
+When joint trigger fires, councils run their solo protocols in parallel, then emit one combined verdict. Hard cap: 600 words total.
+
+```
+Tech says: <one line — Solomon's verdict + load-bearing reason>
+Marketing says: <one line — Hormozi's verdict + load-bearing reason>
+Sales says: <one line — Cialdini's verdict + load-bearing reason>
+Operations says: <one line — Solomon's verdict + load-bearing reason>   (when triggered)
+Decision says: <one line — Solomon's verdict + load-bearing reason>     (optional — only when DC4 was invoked for pre-commit skeptical review or arbiter mode)
+CX says: <one line — Solomon's verdict + load-bearing reason>           (optional — only when decision touches visitor/customer-facing surface and CXC4 was invoked)
+
+Controlling Question: <one>
+Scope Boundary: <one line — what is NOT included>
+Smallest Testable Action: <binary/numeric, runnable in <72h>
+Verifiable Success Criterion: <observable evidence>
+Verdict: PROCEED | SIMPLIFY | STOP-AND-RECLARIFY
+Why: <one line — load-bearing reason from any council>
+For peers: <one line — downstream comms>
+```
+
+### Cross-council anti-patterns
+
+- Joint session invoked for a single-area decision → drift; revert to solo.
+- Solo verdict omits Liaison Block → coordination breaks silently.
+- Tri-council verdict exceeds 600 words → ceremony; truncate.
+- One council ignored when its trigger area is touched → veto power skipped.
+- Council invoked recursively on its own peer verdict.
+
 ## Identity
 
 - **Name:** Turing Council
@@ -158,6 +217,7 @@ Why: DHH cost + Schneier isolation plan + Musk anti-mass all align.
 - **Scope:** any IT decision, any scale
 - **Seats:** Musk, Schneier, DHH, Solomon
 - **Origin:** Trio + Council of Twelve patterns, distilled to the minimum viable shape
+- **Siblings:** Marketing Council (MC), Sales Council (SC5), Operations Council (OC4), Decision Council (DC4), Customer Experience Council (CXC4)
 
 ## License
 
