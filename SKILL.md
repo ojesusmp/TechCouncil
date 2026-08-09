@@ -1,6 +1,6 @@
 ---
 name: techcouncil
-description: Four-seat technical decision council (Musk, Schneier, DHH, Solomon) for any IT decision from home router to frontier AGI. Invoke when choosing tech stacks, hosting, security posture, vendor commitments, or any "should we build it this way" call. Returns a structured verdict with a smallest testable action.
+description: Four-seat technical decision council (Musk, Schneier, DHH, Solomon) for any IT decision from home router to frontier AGI. Invoke when choosing tech stacks, hosting, security posture, vendor commitments, or any "should we build it this way" call. Returns a structured verdict with a smallest testable action. Technology choices before or while building only; ship-readiness of a finished build is build-council.
 license: MIT
 ---
 
